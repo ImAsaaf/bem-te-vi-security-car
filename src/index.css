@@ -1,0 +1,48 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand-yellow: #FFD700;
+  --color-brand-yellow-light: #FFE44D;
+  --color-brand-yellow-dark: #E6C200;
+  --color-brand-black: #0F0F11;
+  --color-brand-black-light: #1A1A1E;
+  --color-brand-black-dark: #070708;
+  --color-brand-gray: #27272A;
+  --color-brand-gray-light: #F4F4F5;
+  
+  --font-sans: "Outfit", "Inter", sans-serif;
+  
+  --shadow-premium: 0 10px 30px -10px rgba(0, 0, 0, 0.5);
+  --shadow-premium-hover: 0 20px 40px -15px rgba(255, 215, 0, 0.15);
+  --shadow-yellow-glow: 0 0 20px 2px rgba(255, 215, 0, 0.3);
+}
+
+/* Aplicando estilos de base */
+@layer base {
+  body {
+    background-color: var(--color-brand-black);
+    color: #f4f4f5;
+    font-family: var(--font-sans);
+    overflow-x: hidden;
+    background-image: 
+      radial-gradient(circle at 10% 20%, rgba(255, 215, 0, 0.04) 0%, transparent 50%),
+      radial-gradient(circle at 90% 80%, rgba(255, 215, 0, 0.03) 0%, transparent 50%);
+    background-attachment: fixed;
+    min-height: 100vh;
+  }
+}
+
+/* Custom premium scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #0F0F11;
+}
+::-webkit-scrollbar-thumb {
+  background: #27272A;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #FFD700;
+}
